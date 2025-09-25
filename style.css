@@ -24,7 +24,7 @@ body {
 }
 
 h1{
-    color: red;
+    color: green;
 }
 
 button{
@@ -32,7 +32,7 @@ button{
     font-size: 1.2rem;
     border: none;
     border-radius: 5px;
-    background-color: #ff4c4c;
+    background-color: green;
     color: white;
     cursor: pointer;
 }
